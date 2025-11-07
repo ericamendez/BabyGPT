@@ -1,0 +1,8 @@
+{"time":"2025-11-06T18:24:44.791160607Z","level":"INFO","msg":"stream: starting","core version":"0.21.3"}
+{"time":"2025-11-06T18:24:45.060461196Z","level":"INFO","msg":"stream: created new stream","id":"k5awx9zs"}
+{"time":"2025-11-06T18:24:45.060489604Z","level":"INFO","msg":"stream: started","id":"k5awx9zs"}
+{"time":"2025-11-06T18:24:45.060508372Z","level":"INFO","msg":"handler: started","stream_id":"k5awx9zs"}
+{"time":"2025-11-06T18:24:45.060526717Z","level":"INFO","msg":"sender: started","stream_id":"k5awx9zs"}
+{"time":"2025-11-06T18:24:45.060505184Z","level":"INFO","msg":"writer: started","stream_id":"k5awx9zs"}
+{"time":"2025-11-06T19:22:17.306485925Z","level":"INFO","msg":"api: retrying HTTP error","status":500,"url":"https://api.wandb.ai/graphql","body":"{\"errors\":[{\"message\":\"context deadline exceeded\",\"path\":[\"project\",\"run\"]}],\"data\":{\"project\":{\"run\":null}}}"}
+{"time":"2025-11-06T19:36:00.89711837Z","level":"INFO","msg":"api: retrying HTTP error","status":500,"url":"https://api.wandb.ai/graphql","body":"{\"errors\":[{\"message\":\"context deadline exceeded\",\"path\":[\"project\",\"run\"]}],\"data\":{\"project\":{\"run\":null}}}"}
